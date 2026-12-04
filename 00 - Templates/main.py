@@ -1,3 +1,4 @@
+from typing import Optional
 
 class Solution:
     def __init__(self, filename: str):
@@ -11,7 +12,7 @@ class Solution:
 
 
 if __name__ == '__main__':
-    sol_test = Solution("test.txt")
+    sol_test = Solution("test-1.txt")
     ans_test = sol_test.solve_1()
     print("Test answer:", ans_test)
 
