@@ -21,7 +21,7 @@ if __name__ == '__main__':
     print("Answer 1:", ans1)
 
     sol_test_2 = Solution("test-2.txt")
-    ans_test_2 = sol_test_1.solve_2()
+    ans_test_2 = sol_test_2.solve_2()
     print("Test 2 answer:", ans_test_2)
 
     ans2 = sol.solve_2()
