@@ -15,4 +15,6 @@ The order we solve this is:
   - Get the list of possible solution for the current position from that neighbor
   - Look at each possible solution and check how many neighbors are in the connections for those possible solutions. Only solutions who have 2+ neighbors should be selected.
 
+I used https://www.desmos.com/calculator/mhq4hsncnh?lang=en to visualize the coordinates. This exposed that the size of the dots does not change.
+
 
